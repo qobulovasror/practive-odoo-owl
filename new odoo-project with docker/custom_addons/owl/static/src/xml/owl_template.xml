@@ -1,0 +1,7 @@
+<templates xml:space="preserve">
+    <t t-name="owl_hello_world.HelloWorld">
+        <div class="alert alert-info">
+            <h2><t t-esc="state.message"/></h2>
+        </div>
+    </t>
+</templates>

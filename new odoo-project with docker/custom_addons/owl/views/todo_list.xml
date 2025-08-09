@@ -1,0 +1,41 @@
+<?xml vesrion="1.0" encoding="UTF-8"?>
+<odoo>
+  <data>
+  <recors id="owl_todo_list_tre_form_view" model="ir.ui.view">
+      <field name="name">owl.todo.form.view</field>
+      <field name="model">owl.todo.list</field>
+      <field name="arch" type="xml">
+          <tree>
+            <field name="name"/>
+            <field name="is_completed"/>
+          </tree>
+      </field>
+  </recors>
+
+  <recors id="owl_todo_list_form_view" model="ir.ui.view">
+      <field name="name">owl.todo.form.view</field>
+      <field name="model">owl.todo.list</field>
+      <field name="arch" type="xml">
+          <form string="Todo List">
+              <sheet>
+                  <group>
+                      <group name="name" string="Name"/>
+                      <group name="is_completed" string="Is Completed"/>
+                  </group>
+              </sheet>
+          </form>
+      </field>
+  </recors>
+
+  <record id="action_owl_todo_list" model="ir.action.act_window">
+      <field name="name">Todo List</field>
+      <field name="model">owl.todo.list</field>
+      <field name="view_mode">tree,form</field>
+  </record>
+
+  <menuitem id="menu_owl_todo_list" name="Todo List" parent="base.menu_custom" action="action_owl_todo_list">
+      <menuitem name="Todo List" id="menu_owl_todo_list" sequence="10" action="action_owl_todo_list"/>
+  </menuitem>
+
+  </data>
+</odoo>
